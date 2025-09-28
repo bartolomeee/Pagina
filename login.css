@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    height: 100vh; /* Altura de la ventana completa */
+    margin: 0;
+    background-image: url('Fondo1\ \(2\).jpg'); /* Reemplaza con la ruta de tu imagen */
+    background-size: cover; 
+    background-repeat: no-repeat; /* Evita la repetición de la imagen */
+    background-position: center;
+    background-color: #f9f9f9; /* Fondo gris claro */
+}
+
+.login-form {
+    padding: 50px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    width: 200px;
+    text-align: center;
+}
+
+
+.login-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px; /* Espacio en todos los lados del input */
+    margin-bottom: 15px;
+    border: black;
+    border-radius: 5px;
+}
+
+.login-form button {
+    padding: 10px 20px;
+    border: none !important; 
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-form .btn-enter {
+    background-color: #007bff !important; 
+    color: #fff !important; 
+    border-radius: 10px !important; 
+    padding: 10px;
+}
+
+.login-form .btn-cancel {
+    background-color: rgb(246, 73, 73) !important; 
+    color: #fff !important;
+    border-radius: 10px !important;
+    padding: 10px;
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulario de Inicio de Sesión</title>
+    <link rel="icon" href="Logo3.png" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="login.css">
+</head>
+<body>
+    <div class="login-form">
+    <form action="conexion.php" method="post">
+        <label for="usuario">Usuario:</label>
+        <input type="text" id="usuario" name="usuario" required><br><br>
+        
+        <label for="contrasena">Contraseña:</label>
+        <input type="password" id="contrasena" name="contrasena" required><br><br>
+        
+        <input type="submit" name="btn-enter" class="btn-enter" value="Entrar">
+        <input type="button" value="Cancelar" class="btn-cancel" name="btn-cancel" onclick="window.history.back();">
+    </form>
+</div>
+</body>
+</html>
+
